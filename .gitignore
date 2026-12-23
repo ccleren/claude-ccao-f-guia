@@ -1,0 +1,10 @@
+# Evita subir por error material del examen o documentos internos
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.docx
+*.pptx
+.DS_Store
+Thumbs.db
+.claude/
