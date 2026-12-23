@@ -6,16 +6,14 @@ Guía de estudio y web de práctica gratuitas para **Claude Certified Associate 
 
 ## Qué incluye
 
-- **[Web de práctica](index.html)**: preguntas aleatorias, práctica por dominio, simulacro de 70 preguntas en 120 minutos y repaso de fallos.
+- **[Web de práctica](https://ccleren.github.io/claude-ccao-f-guia/)**: preguntas aleatorias, práctica por dominio, simulacro de 70 preguntas en 120 minutos y repaso de fallos.
 - **[Guía de estudio](GUIA.md)**: los seis dominios explicados, con reglas para decidir entre opciones parecidas.
 - **[El examen](EXAMEN.md)**: formato, cambios de la versión 1.1, inscripción, reintentos, normas y renovación.
 - **[Banco de preguntas](questions.js)**: 85 preguntas en inglés, con explicación en español.
 
 ## Cómo usar la web
 
-Descarga el repositorio y abre `index.html` en el navegador. No hay que instalar nada. El progreso se guarda solo en tu navegador.
-
-Para publicarla en GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / root**.
+Ábrela en **<https://ccleren.github.io/claude-ccao-f-guia/>**. También puedes descargar el repositorio y abrir `index.html`, sin instalar nada. El progreso se guarda solo en tu navegador.
 
 ## El examen en un vistazo
 
