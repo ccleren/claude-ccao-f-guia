@@ -51,10 +51,10 @@ function home() {
   const seen = QUESTIONS.filter((q) => p[q.id]).length;
   show(`
     <h1>Prepara la certificación Claude Certified Associate</h1>
-    <p>${QUESTIONS.length} preguntas originales en inglés, con la explicación en español.</p>
+    <p>${QUESTIONS.length} preguntas originales en inglés, con la explicación en español. Temario 1.1, en vigor desde el 7 de diciembre de 2026.</p>
     <div class="row">
       <button class="btn primary" id="random">10 preguntas aleatorias</button>
-      <button class="btn" id="exam">Simulacro: 60 preguntas, 120 min</button>
+      <button class="btn" id="exam">Simulacro: 70 preguntas, 120 min</button>
       <button class="btn" id="failed" ${failed.length ? "" : "disabled"}>Repasar fallos (${failed.length})</button>
     </div>
     <h2>Practicar por dominio</h2>

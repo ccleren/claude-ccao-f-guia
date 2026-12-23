@@ -6,10 +6,10 @@ Guía de estudio y web de práctica gratuitas para **Claude Certified Associate 
 
 ## Qué incluye
 
-- **[Web de práctica](index.html)**: preguntas aleatorias, práctica por dominio, simulacro de 60 preguntas en 120 minutos y repaso de fallos.
-- **[Guía de estudio](GUIA.md)**: los siete dominios explicados, con reglas para decidir entre opciones parecidas.
-- **[El examen](EXAMEN.md)**: formato, inscripción, reintentos, normas y renovación.
-- **[Banco de preguntas](questions.js)**: 60 preguntas en inglés, con explicación en español.
+- **[Web de práctica](index.html)**: preguntas aleatorias, práctica por dominio, simulacro de 70 preguntas en 120 minutos y repaso de fallos.
+- **[Guía de estudio](GUIA.md)**: los seis dominios explicados, con reglas para decidir entre opciones parecidas.
+- **[El examen](EXAMEN.md)**: formato, cambios de la versión 1.1, inscripción, reintentos, normas y renovación.
+- **[Banco de preguntas](questions.js)**: 85 preguntas en inglés, con explicación en español.
 
 ## Cómo usar la web
 
@@ -22,23 +22,22 @@ Para publicarla en GitHub Pages: **Settings → Pages → Deploy from a branch �
 | | |
 |---|---|
 | Código | CCAO-F |
-| Preguntas | 60, de respuesta única o múltiple |
+| Preguntas | 70: 60 puntúan y 10 no |
 | Tiempo | 120 minutos |
 | Aprobado | 720 en una escala de 100 a 1000 |
 | Precio | 99 USD |
 | Validez | 12 meses |
 
-Datos de la guía oficial, versión 1.0 (julio de 2026). Pueden cambiar: confírmalos antes de inscribirte.
+Datos de la guía oficial, **versión 1.1, en vigor desde el 7 de diciembre de 2026**. Pueden cambiar: confírmalos antes de inscribirte.
 
 | Dominio | Peso |
 |---|---|
-| 1. Prompting y ejecución de tareas | 14 % |
-| 2. Evaluación y validación de resultados | 21 % |
-| 3. Selección de producto y modelo | 12 % |
-| 4. Integración en flujos y diseño de soluciones | 16 % |
-| 5. Configuración y gestión del conocimiento | 12 % |
-| 6. Gobernanza, riesgo y uso responsable | 15 % |
-| 7. Resolución de problemas y optimización | 10 % |
+| 1. Definición de tareas y prompting | 15 % |
+| 2. Evaluación de resultados y control de calidad | 20 % |
+| 3. Selección de capacidad, modelo y contexto | 15 % |
+| 4. Diseño e integración de flujos de trabajo | 18 % |
+| 5. Configuración y gestión del conocimiento | 15 % |
+| 6. Uso responsable, protección de datos y gobernanza | 17 % |
 
 ## Colaborar
 
